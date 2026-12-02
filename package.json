@@ -1,13 +1,14 @@
 {
   "name": "backend",
   "version": "1.0.0",
+  "description": "Elora Tech Institute Express API with PostgreSQL, authentication, and course services.",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node tests/smoke.cjs"
   },
-  "keywords": [],
+  "keywords": ["education", "express", "postgresql", "authentication", "api"],
   "author": "",
   "license": "ISC",
   "description": "",
