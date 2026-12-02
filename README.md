@@ -26,3 +26,7 @@ Node.js and Express API for Elora Tech Institute. The repository includes Postgr
 ## Security
 
 Credentials and OAuth client configuration that were previously tracked are removed from the current branch by the accompanying change. Treat every credential that was ever committed as compromised: revoke or rotate it with its provider, then update your local deployment environment. Removing a file from the latest revision does not erase it from Git history.
+
+## Checks
+
+Run `npm test` to check API script syntax, ensure the checked-in environment template contains no secret values, and verify the OAuth client file stays out of the current source tree. GitHub Actions runs the same checks on pull requests.
